@@ -1,0 +1,13 @@
+{
+  "background_color": "#ff0000",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "My Daily Note",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "My Daily Note",
+  "start_url": "/",
+  "theme_color": "#079b12",
+  "id": "hurayra.my-daily-note.com",
+  "description": "দৈনিক দিন কাজ ও হিসাবের অ্যাপ"
+}
