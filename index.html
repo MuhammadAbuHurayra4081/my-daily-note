@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tracker</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; background-color: #f4f4f9; }
+        h1 { color: #333; }
+        .input-group { margin-bottom: 15px; }
+        input, select, button { padding: 8px; margin-right: 5px; }
+        button { background-color: #28a745; color: white; border: none; cursor: pointer; }
+        ul { list-style-type: none; padding: 0; }
+        li { background: white; padding: 10px; margin-bottom: 5px; border: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <h1>My Daily</h1>
+    <div class="input-group">
+        <input type="text" id="task" placeholder="কী করছেন?">
+        <input type="number" id="amount" placeholder="টাকা">
+        <select id="type">
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+        </select>
+        <button onclick="addEntry()">Aggiungi</button>
+    </div>
+    <ul id="entries"></ul>
+
+    <script>
+        function addEntry() {
+            const taskInput = document.getElementById('task');
+
+            const amountInput = document.getElementById('amount');
+            const typeInput = document.getElementById('type');
+            
+            if (!taskInput.value) {return;
+            }
+
+            const li = document.createElement('li');
+            li.textContent = `${taskInput.value} - ${typeInput.value === 'income' ? '+' : ''}${amountInput.value || 0}`;
+            document.getElementById('entries').appendChild(li);
+
+            taskInput.value = '';
+            amountInput.value = '';
+        }
+    </script>
+</body>
+</html>
