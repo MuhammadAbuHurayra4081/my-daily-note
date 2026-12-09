@@ -193,23 +193,3 @@ showNotes();
 
 </body>
 </html>
-
-        function addEntry() {
-            const taskInput = document.getElementById('task');
-
-            const amountInput = document.getElementById('amount');
-            const typeInput = document.getElementById('type');
-            
-            if (!taskInput.value) {return;
-            }
-
-            const li = document.createElement('li');
-            li.textContent = `${taskInput.value} - ${typeInput.value === 'income' ? '+' : ''}${amountInput.value || 0}`;
-            document.getElementById('entries').appendChild(li);
-
-            taskInput.value = '';
-            amountInput.value = '';
-        }
-    </script>
-</body>
-</html>
